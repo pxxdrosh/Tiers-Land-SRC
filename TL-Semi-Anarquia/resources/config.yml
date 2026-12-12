@@ -1,0 +1,286 @@
+general:
+  domain: 'tiers.land'
+  region: 'São Paulo'
+  versions: '1.21.11+'
+  server-id: 'SMA-01'
+  update-interval-ticks: 20
+
+bedrock:
+  player-prefixes: ['.']
+  fixed-icons: false
+
+scoreboard:
+  title: ':last:logo:'
+  fallback-title: '&#A855F7&lTIERSLAND'
+  lines:
+    - '&7%date% &8%time% &7%server_id%'
+    - ''
+    - ':last:raposa: &fGrupo: %group_tag%'
+    - ''
+    - ':last:caveira: &fKills: &c%kills%'
+    - ':last:tempo: &fTempo de jogo: &d%playtime%'
+    - ':last:jogadores: &fJogadores: &a%online%'
+    - '🪙 &fCréditos: &6%credits%'
+    - ''
+    - '%domain_gradient%'
+
+tablist:
+  header:
+    - ''
+    - ':last:logo:'
+    - ''
+    - '&f%region% &8| &7%versions%'
+    - ''
+  footer:
+    - ''
+    - '&d%online%&7/&d%max% &fonline &8· &d%ping%ms'
+    - '%domain_gradient%'
+  ranks:
+    owner:
+      weight: 10
+      permission: 'tllobby.rank.owner'
+      prefix: ':last:owner: '
+      fallback-prefix: '&6&lOWNER '
+      name-color: '&6'
+    admin:
+      weight: 20
+      permission: 'tllobby.rank.admin'
+      prefix: ':last:admin: '
+      fallback-prefix: '&4&lADMIN '
+      name-color: '&4'
+    mod:
+      weight: 30
+      permission: 'tllobby.rank.mod'
+      prefix: ':last:mod: '
+      fallback-prefix: '&5&lMOD '
+      name-color: '&5'
+    trial:
+      weight: 40
+      permission: 'tllobby.rank.trial'
+      prefix: ':last:trial: '
+      fallback-prefix: '&5&lTRIAL '
+      name-color: '&5'
+    content:
+      weight: 50
+      permission: 'tllobby.rank.content'
+      prefix: ':last:content: '
+      fallback-prefix: '&b&lCONTENT '
+      name-color: '&b'
+    beta:
+      weight: 60
+      permission: 'tllobby.rank.beta'
+      prefix: ':last:beta: '
+      fallback-prefix: '&1&lBETA '
+      name-color: '&1'
+    aura:
+      weight: 70
+      permission: 'tllobby.rank.aura'
+      prefix: ':last:aura: '
+      fallback-prefix: '&3&lAURA '
+      name-color: '&3'
+    vip:
+      weight: 80
+      permission: 'tllobby.rank.vip'
+      prefix: ':last:vip: '
+      fallback-prefix: '&a&lVIP '
+      name-color: '&a'
+    membro:
+      weight: 999
+      permission: ''
+      prefix: ''
+      fallback-prefix: ''
+      name-color: '&7'
+
+chat:
+  default-channel: local
+  local-radius: 100
+  local-prefix: '&8[&eL&8] '
+  global-prefix: '&8[&aG&8] '
+  format: '%prefix%%name_color%%player%&f: %message%'
+
+rtp:
+  world: world
+  warmup-seconds: 3
+  radius: 4000
+  attempts: 24
+
+npcs:
+  world: world
+  count: 39
+  max-active: 12
+  skins: {}
+  names:
+    - PedrinPvP
+    - Kauanzin
+    - xLuan
+    - GuuhBR
+    - MatheusG
+    - N1colas
+    - Viniツ
+    - Fellps
+    - DaviK
+    - Rykel
+    - LipeX
+    - JuninFPS
+    - Bielzin
+    - KauaR
+    - zThiago
+    - NandoX
+    - Lkzin
+    - Pdrx
+    - MiguelZ
+    - Ttav
+    - Enzok
+    - Rafaa
+    - S4nt
+    - LuccaG
+    - Vitin
+    - KaduX
+    - Ghostzin
+    - xMurilo
+    - Ryanツ
+    - Dnz
+    - PedroH
+    - Sxam
+    - FelipeX
+    - Jvzin
+    - L7zin
+    - Arthuz
+    - Guizin
+    - NatanK
+    - Ruanx
+    - DuduZ
+pvp:
+  initial-elo: 1000
+  elo-k-factor: 32
+  kill-credits: 25
+  minimum-bounty: 50
+  repeat-kill-cooldown-seconds: 600
+  streak-rewards:
+    '3': 50
+    '5': 125
+    '10': 300
+    '20': 750
+  death-coordinates: true
+  drop-player-heads: true
+
+wanted:
+  kill-threshold: 3
+  credits-per-kill: 75
+
+reputation:
+  minimum-trade-value: 20
+  trade-pair-cooldown-seconds: 3600
+
+guilds:
+  max-members: 12
+  invite-seconds: 120
+  betrayal-seconds: 600
+
+teleport:
+  warmup-seconds: 15
+  damage-lock-seconds: 15
+  disable-individual: true
+  tpa:
+    enabled: true
+    warmup-seconds: 3
+    expiry-seconds: 60
+
+perks:
+  homes: {member: 1, vip: 3, staff: 5}
+
+command-policy:
+  restricted: [about, version, ver, plugins, pl, help, '?', paper, spigot, timings, icanhasbukkit, reload, restart, stop, op, deop, execute, data, function, datapack, debug]
+
+timber:
+  enabled: true
+  max-logs: 96
+
+kits:
+  vip:
+    access: vip
+    cooldown-seconds: 86400
+    items:
+      - {material: COOKED_BEEF, amount: 24}
+      - {material: TORCH, amount: 32}
+      - {material: CAMPFIRE, amount: 2}
+  comida:
+    cooldown-seconds: 1800
+    items:
+      - {material: COOKED_BEEF, amount: 16}
+      - {material: BREAD, amount: 8}
+  pa:
+    cooldown-seconds: 3600
+    items:
+      - {material: STONE_SHOVEL, amount: 1}
+  iniciante:
+    once: true
+    items:
+      - {material: STONE_PICKAXE, amount: 1}
+      - {material: STONE_AXE, amount: 1}
+      - {material: STONE_SHOVEL, amount: 1}
+      - {material: BREAD, amount: 12}
+      - {material: TORCH, amount: 16}
+
+combat:
+  duration-seconds: 25
+  logout-loss-credits: 50
+  blocked-commands: [rtp, spawn, home, homes, warp, warps, back, tpa, tpahere, tpaccept, tp, hub, lobby, server]
+  safe-spawn-radius: 24
+  safe-spawn-world: world
+
+koth:
+  enabled: true
+  world: world
+  offset-x: 120
+  offset-z: 0
+  radius: 12
+  vertical-radius: 12
+  first-start-minutes: 15
+  interval-minutes: 90
+  duration-seconds: 600
+  capture-seconds: 60
+  reward-credits: 300
+
+airdrop:
+  enabled: true
+  world: world
+  radius: 3500
+  minimum-distance-from-spawn: 150
+  first-start-minutes: 8
+  interval-minutes: 45
+  duration-seconds: 420
+  unlock-seconds: 25
+  crate-credits: 100
+  loot-rolls: 4
+  tiers:
+    common: {weight: 65}
+    rare: {weight: 28, credits: 200, rolls: 5}
+    legendary: {weight: 7, credits: 425, rolls: 7}
+  loot:
+    - {material: DIAMOND, min: 3, max: 8, weight: 25}
+    - {material: GOLDEN_APPLE, min: 2, max: 5, weight: 25}
+    - {material: ENDER_PEARL, min: 4, max: 12, weight: 20}
+    - {material: OBSIDIAN, min: 12, max: 32, weight: 20}
+    - {material: EXPERIENCE_BOTTLE, min: 8, max: 24, weight: 18}
+    - {material: COOKED_BEEF, min: 16, max: 32, weight: 12}
+    - {material: ARROW, min: 24, max: 48, weight: 12}
+    - {material: NETHERITE_SCRAP, min: 1, max: 2, weight: 8}
+    - {material: ENCHANTED_GOLDEN_APPLE, min: 1, max: 1, weight: 2}
+  rare-loot:
+    - {material: DIAMOND_SWORD, min: 1, max: 1, weight: 12, enchantments: {sharpness: 3, unbreaking: 2}}
+    - {material: DIAMOND_CHESTPLATE, min: 1, max: 1, weight: 12, enchantments: {protection: 2, unbreaking: 2}}
+    - {material: DIAMOND_PICKAXE, min: 1, max: 1, weight: 12, enchantments: {efficiency: 4, unbreaking: 2}}
+    - {material: BOW, min: 1, max: 1, weight: 10, enchantments: {power: 4, unbreaking: 2}}
+    - {material: TOTEM_OF_UNDYING, min: 1, max: 1, weight: 10}
+    - {material: NETHERITE_SCRAP, min: 2, max: 4, weight: 12}
+    - {material: GOLDEN_APPLE, min: 6, max: 12, weight: 18}
+    - {material: ENDER_PEARL, min: 10, max: 16, weight: 14}
+  legendary-loot:
+    - {material: NETHERITE_INGOT, min: 1, max: 2, weight: 20}
+    - {material: NETHERITE_UPGRADE_SMITHING_TEMPLATE, min: 1, max: 1, weight: 16}
+    - {material: NETHERITE_SWORD, min: 1, max: 1, weight: 8, enchantments: {sharpness: 4, unbreaking: 3}}
+    - {material: NETHERITE_BOOTS, min: 1, max: 1, weight: 8, enchantments: {protection: 3, feather_falling: 4, unbreaking: 3}}
+    - {material: ENCHANTED_GOLDEN_APPLE, min: 1, max: 2, weight: 18}
+    - {material: TOTEM_OF_UNDYING, min: 1, max: 1, weight: 20}
+    - {material: OBSIDIAN, min: 40, max: 64, weight: 10}

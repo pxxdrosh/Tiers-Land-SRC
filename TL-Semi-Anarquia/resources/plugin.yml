@@ -1,0 +1,26 @@
+name: TL-Semi-Anarquia
+version: 1.3.18
+main: dev.pxxdro.tiers.semi.TLSemiAnarquia
+api-version: '1.21.11'
+description: Eventos, progressão PvP, economia, combate e interface do Semi-Anarquia.
+softdepend: [RPEngine, Geyser-Spigot, floodgate]
+
+permissions:
+  tlsemi.chat.color:
+    description: Permite usar cores nas mensagens do Semi-Anarquia.
+    default: op
+  tlsemi.events.admin:
+    description: Inicia e encerra eventos e concede créditos.
+    default: op
+  tlsemi.teleport.admin:
+    description: Permite teleporte administrativo entre jogadores fora de combate.
+    default: op
+  tlsemi.perks.vip:
+    description: Libera as vantagens de VIP.
+    default: false
+  tlsemi.perks.staff:
+    description: Libera chat privado, homes extras e diagnóstico de comandos.
+    default: op
+  tlsemi.commands.inspect:
+    description: Permite ver e executar os aliases de diagnóstico conforme as permissões do servidor.
+    default: op
