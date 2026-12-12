@@ -1,0 +1,218 @@
+# ==============================================================================
+# TL-Lobby - Configuração Principal (TiersLand | 1.21.11+ | RPEngine)
+# ==============================================================================
+
+general:
+  domain: "tiersland.com"
+  region: "São Paulo"
+  versions: "1.21.11+"
+  lobby-id: "L1"
+  update-interval-ticks: 20
+
+mysql:
+  enabled: false
+  host: "127.0.0.1"
+  port: 3306
+  database: "tiersland"
+  username: "root"
+  password: ""
+  table: "tl_lobby_players"
+
+hotbar:
+  enabled: true
+  clear-on-join: true
+  profile:
+    slot: 0
+    material: "PLAYER_HEAD"
+    name: "&aPerfil"
+    lore:
+      - "&7Clique com o botão direito para abrir."
+  selector:
+    slot: 4
+    material: "COMPASS"
+    name: "&aSelecionar Modo"
+    lore:
+      - "&7Clique com o botão direito para abrir."
+  party:
+    slot: 5
+    material: "CAKE"
+    name: "&aParty e Eventos"
+    lore:
+      - "&7Clique com o botão direito para abrir."
+  cosmetics:
+    slot: 8
+    rpengine-item: "last:cosmeticos"
+    material: "CHEST"
+    name: "&aCosméticos"
+    lore:
+      - "&7Clique com o botão direito para abrir."
+
+menus:
+  modes:
+    screen-icon: ":last:menu_modos_bg:"
+    fallback-title: "&8Selecionar Modo"
+    smp:
+      server: "smp"
+      name: "&a&lSMP"
+      lore:
+        - "&eClique para entrar no SMP"
+    practice:
+      server: "practice"
+      name: "&d&lPRACTICE"
+      lore:
+        - "&eClique para entrar no Practice"
+    battle-royale:
+      server: "battleroyale"
+      name: "&6&lBATTLE ROYALE"
+      lore:
+        - "&eClique para entrar no Battle Royale"
+  profile:
+    screen-icon: ":last:menu_perfil_bg:"
+    fallback-title: "&8Perfil"
+  cosmetics:
+    screen-icon: ":last:menu_cosmeticos_bg:"
+    fallback-title: "&8Cosméticos"
+
+lobby:
+  teleport-on-join: true
+  void-y: 0.0
+  protect-world: true
+  disable-hunger: true
+  disable-damage: true
+  disable-mobs: true
+  disable-weather: true
+  always-day: true
+  day-time: 6000
+  slime-pad:
+    enabled: true
+    horizontal: 1.8
+    vertical: 0.9
+  spawn:
+    world: "world"
+    x: 0.5
+    y: 65.0
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
+
+chat:
+  enabled: true
+  format: "%prefix%%name_color%%player%&f: %message%"
+
+bossbar:
+  enabled: true
+  interval-ticks: 4
+  color: "PURPLE"
+  overlay: "PROGRESS"
+  progress: 1.0
+  frames:
+    - "&#A855F7&lTIERSLAND &8| &fBem-vindo ao Lobby!"
+    - "&#C084FC&lT&#A855F7&lIERSLAND &8| &fBem-vindo ao Lobby!"
+    - "&#FFFFFF&lT&#C084FC&lI&#A855F7&lERSLAND &8| &fBem-vindo ao Lobby!"
+    - "&#A855F7&lT&#FFFFFF&lI&#C084FC&lE&#A855F7&lRSLAND &8| &fBem-vindo ao Lobby!"
+    - "&#A855F7&lTI&#FFFFFF&lE&#C084FC&lR&#A855F7&lSLAND &8| &fBem-vindo ao Lobby!"
+    - "&#A855F7&lTIE&#FFFFFF&lR&#C084FC&lS&#A855F7&lLAND &8| &fBem-vindo ao Lobby!"
+    - "&#A855F7&lTIER&#FFFFFF&lS&#C084FC&lL&#A855F7&lAND &8| &fBem-vindo ao Lobby!"
+    - "&#A855F7&lTIERS&#FFFFFF&lL&#C084FC&lA&#A855F7&lND &8| &d%domain%"
+    - "&#A855F7&lTIERSL&#FFFFFF&lA&#C084FC&lN&#A855F7&lD &8| &d%domain%"
+    - "&#A855F7&lTIERSLA&#FFFFFF&lN&#C084FC&lD &8| &d%domain%"
+    - "&#A855F7&lTIERSLAN&#FFFFFF&lD &8| &d%domain%"
+    - "&#FFFFFF&lTIERSLAND &8| &d%domain%"
+
+scoreboard:
+  enabled: true
+  mode: "CUSTOM"
+  rpengine-id: "last:lobby"
+  title: ":last:logo:"
+  fallback-title: "&#A855F7&lTIERSLAND"
+  lines:
+    - "&7%date% &8%time% &7%lobby_id%"
+    - "&1"
+    - ":last:nivel: &fNível: &d%level%"
+    - "&fGrupo: %group_tag%"
+    - "&2"
+    - ":last:cash: &fCoins: &e%coins%"
+    - "&3"
+    - "&fJogadores: &d%online%&7/&d%max%"
+    - "&4"
+    - "&#A855F7%domain%"
+
+tablist:
+  enabled: true
+  header:
+    - ""
+    - ":last:logo:"
+    - ""
+    - "&f%region% &8| &7%versions%"
+    - ""
+  footer:
+    - ""
+    - "&d%online%&7/&d%max% &fonline &8· &d%ping%ms"
+    - "&#A855F7%domain%"
+
+  # Ordem de prioridade no Tab e Chat (menor weight = mais acima no Tab)
+  ranks:
+    owner:
+      weight: 10
+      permission: "tllobby.rank.owner"
+      prefix: ":last:owner: "
+      fallback-prefix: "&6&lOWNER "
+      name-color: "&6"
+    admin:
+      weight: 20
+      permission: "tllobby.rank.admin"
+      prefix: ":last:admin: "
+      fallback-prefix: "&4&lADMIN "
+      name-color: "&4"
+    mod:
+      weight: 30
+      permission: "tllobby.rank.mod"
+      prefix: ":last:mod: "
+      fallback-prefix: "&5&lMOD "
+      name-color: "&5"
+    trial:
+      weight: 40
+      permission: "tllobby.rank.trial"
+      prefix: ":last:trial: "
+      fallback-prefix: "&5&lTRIAL "
+      name-color: "&5"
+    content:
+      weight: 50
+      permission: "tllobby.rank.content"
+      prefix: ":last:content: "
+      fallback-prefix: "&b&lCONTENT "
+      name-color: "&b"
+    beta:
+      weight: 60
+      permission: "tllobby.rank.beta"
+      prefix: ":last:beta: "
+      fallback-prefix: "&1&lBETA "
+      name-color: "&1"
+    aura:
+      weight: 70
+      permission: "tllobby.rank.aura"
+      prefix: ":last:aura: "
+      fallback-prefix: "&3&lAURA "
+      name-color: "&3"
+    vip:
+      weight: 80
+      permission: "tllobby.rank.vip"
+      prefix: ":last:vip: "
+      fallback-prefix: "&a&lVIP "
+      name-color: "&a"
+    membro:
+      weight: 999
+      permission: ""
+      prefix: ""
+      fallback-prefix: ""
+      name-color: "&7"
+
+messages:
+  prefix: ""
+  no-permission: "&cVocê não tem permissão para isso."
+  reloaded: "&aConfiguração recarregada com sucesso."
+  spawn-set: "&aSpawn do lobby definido na sua posição atual."
+  only-players: "&cEste comando só pode ser usado por jogadores."
+  gamemode-changed: "&aModo de jogo alterado para &f%gamemode%&a."
+  gamemode-changed-other: "&aModo de jogo de &f%player% &aalterado para &f%gamemode%&a."
+  gamemode-usage: "&cUso: /gamemode <0|1|2|3|survival|creative|adventure|spectator> [jogador]"

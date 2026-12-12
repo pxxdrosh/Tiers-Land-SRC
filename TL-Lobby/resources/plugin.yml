@@ -1,0 +1,63 @@
+name: TL-Lobby
+version: 1.0.0
+main: dev.pxxdro.tiers.land.TLLobby
+api-version: '1.21.11'
+author: pxxdro
+description: Lobby plugin for TiersLand with RPEngine scoreboard logo, icons, tags, chat, and tablist.
+softdepend:
+  - RPEngine
+  - PlaceholderAPI
+
+commands:
+  tllobby:
+    description: Gerencia o TL-Lobby
+    aliases: [tlobby, lobby]
+    usage: /tllobby <reload|setspawn|spawn|coins|level>
+  setspawn:
+    description: Define o spawn do lobby
+    usage: /setspawn
+  spawn:
+    description: Teleporta para o spawn do lobby
+    usage: /spawn
+  gamemode:
+    description: Altera o modo de jogo
+    aliases: [gm]
+    usage: /gamemode <0|1|2|3|survival|creative|adventure|spectator> [jogador]
+
+permissions:
+  tllobby.admin:
+    description: Acesso total aos comandos administrativos do TL-Lobby
+    default: op
+  tllobby.build:
+    description: Permite construir e quebrar blocos no lobby
+    default: op
+  tllobby.gamemode:
+    description: Permite usar /gamemode e /gm
+    default: op
+  tllobby.chat.color:
+    description: Permite usar cores no chat
+    default: op
+  tllobby.rank.owner:
+    description: Rank Owner
+    default: false
+  tllobby.rank.admin:
+    description: Rank Admin
+    default: false
+  tllobby.rank.mod:
+    description: Rank Mod
+    default: false
+  tllobby.rank.trial:
+    description: Rank Trial
+    default: false
+  tllobby.rank.content:
+    description: Rank Content
+    default: false
+  tllobby.rank.beta:
+    description: Rank Beta
+    default: false
+  tllobby.rank.aura:
+    description: Rank Aura
+    default: false
+  tllobby.rank.vip:
+    description: Rank VIP
+    default: false
